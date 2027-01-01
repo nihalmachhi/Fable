@@ -1,0 +1,13 @@
+{
+  "model_name": "dleemiller/finecat-nli-v2-xs",
+  "seed": 42,
+  "max_length": 128,
+  "epochs": 1,
+  "learning_rate": 0.000005,
+  "weight_decay": 0.01,
+  "batch_size": 16,
+  "eval_batch_size": 16,
+  "patience": 1,
+  "gradient_clip": 1.0,
+  "validation_limit": 512
+}

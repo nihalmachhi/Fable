@@ -1,0 +1,13 @@
+{
+  "model_name": "artifacts/models/relevance",
+  "seed": 42,
+  "max_length": 128,
+  "epochs": 2,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "batch_size": 32,
+  "eval_batch_size": 32,
+  "patience": 1,
+  "gradient_clip": 1.0,
+  "validation_limit": 2000
+}
