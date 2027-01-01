@@ -1,0 +1,26 @@
+{
+  "question": "Did the city open the public library on Monday?",
+  "documents": [
+    {
+      "id": "library-bulletin",
+      "text": "The city opened the public library on Monday morning.",
+      "claim": "The city opened the public library on Monday.",
+      "source_id": "city-bulletin",
+      "published_at": "2026-12-28"
+    },
+    {
+      "id": "library-copy",
+      "text": "The city opened the public library on Monday morning.",
+      "claim": "The city opened the public library on Monday.",
+      "source_id": "newsletter",
+      "published_at": "2026-12-29"
+    },
+    {
+      "id": "library-update",
+      "text": "The city did not open the public library on Monday. It remained closed all day.",
+      "claim": "The city opened the public library on Monday.",
+      "source_id": "city-update",
+      "published_at": "2026-12-29"
+    }
+  ]
+}

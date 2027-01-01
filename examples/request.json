@@ -1,0 +1,11 @@
+{
+  "question": "What is retrieval augmented generation?",
+  "documents": [
+    {
+      "id": "example-1",
+      "text": "Retrieval augmented generation combines retrieved passages with a language model to generate an answer.",
+      "claim": "Retrieval augmented generation combines retrieved passages with a language model.",
+      "source_id": "example"
+    }
+  ]
+}
