@@ -1,0 +1,16 @@
+{
+  "relevance": 0.25,
+  "support": 0.30,
+  "quality": 0.20,
+  "freshness": 0.10,
+  "usefulness": 0.15,
+  "support_threshold": 0.7,
+  "contradiction_threshold": 0.7,
+  "relevance_threshold": 0.5,
+  "duplicate_threshold": 0.92,
+  "half_life_days": 365,
+  "topic_half_lives": {
+    "market": 1,
+    "software": 30
+  }
+}
