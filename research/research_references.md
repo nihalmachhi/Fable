@@ -1,0 +1,11 @@
+# Research references
+
+* Thorne, Vlachos, Christodoulopoulos and Mittal, 2018, [FEVER](https://aclanthology.org/N18-1074/). Human annotators verify altered Wikipedia claims and identify evidence. Fable uses claim evidence inference and separates pair classification from evidence retrieval.
+* Williams, Nangia and Bowman, 2018, [MultiNLI](https://arxiv.org/abs/1704.05426). Annotated sentence pairs across genres test inference. Fable uses the three inference labels for fine tuning and evaluates domain transfer separately.
+* Thakur et al., 2021, [BEIR](https://arxiv.org/abs/2104.08663). Compares retrieval systems across heterogeneous datasets. Fable uses query level judgments and BM25 as a baseline.
+* Akhtar, Aly, Chen, Deng, Schlichtkrull, Whitehouse and Vlachos, July 2025, [AVeriTeC shared task](https://aclanthology.org/2025.fever-1.15/). Systems retrieve evidence and predict real claim verdicts under compute limits. Fable focuses on compact local inference over supplied passages.
+* Braun, Rothermel, Rohrbach and Rohrbach, July 2025, [DEFAME](https://proceedings.mlr.press/v267/braun25b.html). Combines multimodal experts and web evidence in fact checking. Fable limits the initial scope to text and local inference.
+* [MiniLM L6 model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [MiniLM L3 model card](https://huggingface.co/sentence-transformers/paraphrase-MiniLM-L3-v2). Sentence embedding candidates with Apache 2.0 model licenses. Compare task accuracy after training; model card embedding scores are not NLI results.
+* [RAGAS documentation](https://docs.ragas.io/) and [Hugging Face Datasets documentation](https://huggingface.co/docs/datasets). Project documentation for evaluation and data loading respectively.
+* Akhtar, Schlichtkrull and Vlachos, 2026, [Ev2R](https://aclanthology.org/2026.tacl-1.25/). Combines reference alignment with verdict support and compares metrics against human ratings. Fable should report retrieval and support separately; it does not implement the Ev2R judge.
+* Diggelmann, Boyd-Graber, Bulian, Ciaramita and Leippold, December 2020, [CLIMATE-FEVER](https://arxiv.org/abs/2012.00614). Experts annotate evidence for real climate claims. Fable uses the original test split for external pair verification and retains the distinction between claim and evidence labels.
